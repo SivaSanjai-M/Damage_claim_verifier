@@ -1,0 +1,656 @@
+2026-06-19 21:19:21,107 INFO damage_claim_verifier.main: Starting pipeline. Input: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/claims.csv, Output: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/output.csv
+2026-06-19 21:19:21,112 INFO damage_claim_verifier.main: Processing claim 1/44: user_002
+2026-06-19 21:19:21,112 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:21,114 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,114 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=dent, object_part=front_bumper;headlight
+2026-06-19 21:19:21,115 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_001/img_1.jpg (ID: img_1)
+2026-06-19 21:19:21,142 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,142 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_001/img_2.jpg (ID: img_2)
+2026-06-19 21:19:21,147 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,148 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_001/img_3.jpg (ID: img_3)
+2026-06-19 21:19:21,622 INFO damage_claim_verifier.image_analyzer: Image img_3 detected as blurry (score: 13.51)
+2026-06-19 21:19:21,623 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,624 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue dent
+2026-06-19 21:19:21,626 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:21,626 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_002
+2026-06-19 21:19:21,628 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_002: ['blurry_image']
+2026-06-19 21:19:21,628 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:21,628 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:21,629 INFO damage_claim_verifier.main: Processing claim 2/44: user_005
+2026-06-19 21:19:21,629 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:21,629 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,629 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=scratch, object_part=door
+2026-06-19 21:19:21,629 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_003/img_1.jpg (ID: img_1)
+2026-06-19 21:19:21,635 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,635 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue scratch
+2026-06-19 21:19:21,638 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:21,639 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_005
+2026-06-19 21:19:21,640 INFO damage_claim_verifier.risk_analyzer: User user_005 flagged with user_history_risk.
+2026-06-19 21:19:21,640 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_005: ['user_history_risk']
+2026-06-19 21:19:21,640 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:21,640 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:21,641 INFO damage_claim_verifier.main: Processing claim 3/44: user_004
+2026-06-19 21:19:21,641 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:21,641 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,641 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=glass_shatter, object_part=windshield
+2026-06-19 21:19:21,641 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_004/img_1.jpg (ID: img_1)
+2026-06-19 21:19:21,657 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,657 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_004/img_2.jpg (ID: img_2)
+2026-06-19 21:19:21,659 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,659 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue glass_shatter
+2026-06-19 21:19:21,662 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:21,662 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_004
+2026-06-19 21:19:21,663 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_004: ['none']
+2026-06-19 21:19:21,663 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:21,663 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:21,664 INFO damage_claim_verifier.main: Processing claim 4/44: user_007
+2026-06-19 21:19:21,664 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:21,664 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,664 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=missing_part, object_part=side_mirror
+2026-06-19 21:19:21,664 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_005/img_1.jpg (ID: img_1)
+2026-06-19 21:19:21,690 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,690 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_005/img_2.jpg (ID: img_2)
+2026-06-19 21:19:21,700 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,700 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue missing_part
+2026-06-19 21:19:21,703 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:21,703 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_007
+2026-06-19 21:19:21,705 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_007: ['none']
+2026-06-19 21:19:21,705 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:21,705 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:21,706 INFO damage_claim_verifier.main: Processing claim 5/44: user_008
+2026-06-19 21:19:21,706 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:21,707 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,707 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=dent, object_part=windshield;hood
+2026-06-19 21:19:21,708 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_006/img_1.jpg (ID: img_1)
+2026-06-19 21:19:21,717 INFO damage_claim_verifier.image_analyzer: Image img_1 detected as blurry (score: 6.88)
+2026-06-19 21:19:21,717 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,718 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue dent
+2026-06-19 21:19:21,719 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:21,720 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_008
+2026-06-19 21:19:21,721 INFO damage_claim_verifier.risk_analyzer: User user_008 flagged with user_history_risk.
+2026-06-19 21:19:21,721 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_008: ['blurry_image', 'user_history_risk']
+2026-06-19 21:19:21,721 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:21,722 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:21,722 INFO damage_claim_verifier.main: Processing claim 6/44: user_003
+2026-06-19 21:19:21,722 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:21,722 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,723 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=dent, object_part=rear_bumper
+2026-06-19 21:19:21,723 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_007/img_1.jpg (ID: img_1)
+2026-06-19 21:19:21,724 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,724 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_007/img_2.jpg (ID: img_2)
+2026-06-19 21:19:21,744 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,744 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue dent
+2026-06-19 21:19:21,747 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:21,747 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_003
+2026-06-19 21:19:21,749 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_003: ['none']
+2026-06-19 21:19:21,749 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:21,749 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:21,749 INFO damage_claim_verifier.main: Processing claim 7/44: user_011
+2026-06-19 21:19:21,749 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:21,750 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,750 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=broken_part, object_part=headlight
+2026-06-19 21:19:21,750 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_008/img_1.jpg (ID: img_1)
+2026-06-19 21:19:21,949 INFO damage_claim_verifier.image_analyzer: Image img_1 detected as blurry (score: 51.13)
+2026-06-19 21:19:21,975 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,976 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_008/img_2.jpg (ID: img_2)
+2026-06-19 21:19:21,977 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,977 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue broken_part
+2026-06-19 21:19:21,979 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:21,979 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_011
+2026-06-19 21:19:21,980 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_011: ['blurry_image']
+2026-06-19 21:19:21,981 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:21,981 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:21,981 INFO damage_claim_verifier.main: Processing claim 8/44: user_004
+2026-06-19 21:19:21,981 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:21,982 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,982 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=dent, object_part=rear_bumper;door
+2026-06-19 21:19:21,982 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_010/img_1.jpg (ID: img_1)
+2026-06-19 21:19:21,984 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,984 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_010/img_2.jpg (ID: img_2)
+2026-06-19 21:19:21,993 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:21,993 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_010/img_3.jpg (ID: img_3)
+2026-06-19 21:19:22,003 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,003 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue dent
+2026-06-19 21:19:22,006 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:22,006 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_004
+2026-06-19 21:19:22,008 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_004: ['none']
+2026-06-19 21:19:22,008 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,009 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,009 INFO damage_claim_verifier.main: Processing claim 9/44: user_018
+2026-06-19 21:19:22,009 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:22,010 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,010 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crack, object_part=headlight;taillight
+2026-06-19 21:19:22,010 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_011/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,019 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,020 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue crack
+2026-06-19 21:19:22,022 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:22,023 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_018
+2026-06-19 21:19:22,024 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_018: ['none']
+2026-06-19 21:19:22,025 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,025 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,026 INFO damage_claim_verifier.main: Processing claim 10/44: user_014
+2026-06-19 21:19:22,027 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:22,028 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,029 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crack, object_part=windshield
+2026-06-19 21:19:22,029 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_014/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,043 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,044 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue crack
+2026-06-19 21:19:22,046 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:22,047 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_014
+2026-06-19 21:19:22,048 INFO damage_claim_verifier.risk_analyzer: User user_014 flagged with user_history_risk.
+2026-06-19 21:19:22,048 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_014: ['user_history_risk']
+2026-06-19 21:19:22,049 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,049 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,049 INFO damage_claim_verifier.main: Processing claim 11/44: user_017
+2026-06-19 21:19:22,049 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:22,050 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,050 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crack, object_part=screen
+2026-06-19 21:19:22,050 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_017/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,052 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,052 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_017/img_2.jpg (ID: img_2)
+2026-06-19 21:19:22,053 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,054 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue crack
+2026-06-19 21:19:22,056 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:22,056 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:22,057 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_017
+2026-06-19 21:19:22,058 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_017: ['none']
+2026-06-19 21:19:22,059 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,059 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,060 INFO damage_claim_verifier.main: Processing claim 12/44: user_018
+2026-06-19 21:19:22,060 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:22,061 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,061 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=broken_part, object_part=keyboard
+2026-06-19 21:19:22,061 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_018/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,064 ERROR damage_claim_verifier.image_analyzer: OpenCV quality check failed for /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_018/img_1.jpg: Failed to load image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_018/img_1.jpg
+2026-06-19 21:19:22,065 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,065 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue broken_part
+2026-06-19 21:19:22,069 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:22,069 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:22,069 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_018
+2026-06-19 21:19:22,070 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_018: ['damage_not_visible']
+2026-06-19 21:19:22,070 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,071 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,071 INFO damage_claim_verifier.main: Processing claim 13/44: user_019
+2026-06-19 21:19:22,071 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:22,071 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,072 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crack, object_part=screen
+2026-06-19 21:19:22,072 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_019/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,404 INFO damage_claim_verifier.image_analyzer: Image img_1 detected as blurry (score: 51.82)
+2026-06-19 21:19:22,406 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,407 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_019/img_2.jpg (ID: img_2)
+2026-06-19 21:19:22,408 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,409 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_019/img_3.jpg (ID: img_3)
+2026-06-19 21:19:22,421 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,421 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue crack
+2026-06-19 21:19:22,424 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:22,424 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:22,424 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_019
+2026-06-19 21:19:22,426 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_019: ['blurry_image']
+2026-06-19 21:19:22,426 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,426 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,426 INFO damage_claim_verifier.main: Processing claim 14/44: user_020
+2026-06-19 21:19:22,426 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:22,427 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,427 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crack, object_part=screen
+2026-06-19 21:19:22,427 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_020/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,431 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,432 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue crack
+2026-06-19 21:19:22,434 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:22,434 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:22,434 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_020
+2026-06-19 21:19:22,436 INFO damage_claim_verifier.risk_analyzer: User user_020 flagged with user_history_risk.
+2026-06-19 21:19:22,436 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_020: ['user_history_risk']
+2026-06-19 21:19:22,436 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,436 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,437 INFO damage_claim_verifier.main: Processing claim 15/44: user_025
+2026-06-19 21:19:22,437 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:22,437 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,438 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=missing_part, object_part=keyboard
+2026-06-19 21:19:22,438 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_025/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,470 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,471 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_025/img_2.jpg (ID: img_2)
+2026-06-19 21:19:22,472 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,472 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue missing_part
+2026-06-19 21:19:22,475 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:22,475 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:22,475 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_025
+2026-06-19 21:19:22,476 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_025: ['none']
+2026-06-19 21:19:22,476 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,476 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,476 INFO damage_claim_verifier.main: Processing claim 16/44: user_026
+2026-06-19 21:19:22,477 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:22,477 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,477 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crack, object_part=screen
+2026-06-19 21:19:22,477 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_026/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,481 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,481 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue crack
+2026-06-19 21:19:22,484 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:22,484 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:22,484 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_026
+2026-06-19 21:19:22,485 INFO damage_claim_verifier.risk_analyzer: User user_026 flagged with user_history_risk.
+2026-06-19 21:19:22,486 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_026: ['user_history_risk']
+2026-06-19 21:19:22,486 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,486 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,486 INFO damage_claim_verifier.main: Processing claim 17/44: user_027
+2026-06-19 21:19:22,487 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:22,487 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,489 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=water_damage, object_part=screen;keyboard
+2026-06-19 21:19:22,489 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_027/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,814 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,814 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_027/img_2.jpg (ID: img_2)
+2026-06-19 21:19:22,815 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,816 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue water_damage
+2026-06-19 21:19:22,817 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=water, stain, or label damage
+2026-06-19 21:19:22,817 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:22,817 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_027
+2026-06-19 21:19:22,818 INFO damage_claim_verifier.risk_analyzer: User user_027 flagged with user_history_risk.
+2026-06-19 21:19:22,819 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_027: ['user_history_risk']
+2026-06-19 21:19:22,819 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,819 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,819 INFO damage_claim_verifier.main: Processing claim 18/44: user_028
+2026-06-19 21:19:22,820 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:22,820 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,820 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=broken_part, object_part=keyboard
+2026-06-19 21:19:22,820 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_028/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,822 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,822 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue broken_part
+2026-06-19 21:19:22,825 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:22,825 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:22,825 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_028
+2026-06-19 21:19:22,826 INFO damage_claim_verifier.risk_analyzer: User user_028 flagged with user_history_risk.
+2026-06-19 21:19:22,826 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_028: ['user_history_risk']
+2026-06-19 21:19:22,826 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,826 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,827 INFO damage_claim_verifier.main: Processing claim 19/44: user_029
+2026-06-19 21:19:22,827 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:22,827 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,827 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crushed_packaging, object_part=package_corner;box
+2026-06-19 21:19:22,828 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_029/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,837 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,837 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_029/img_2.jpg (ID: img_2)
+2026-06-19 21:19:22,842 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,843 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue crushed_packaging
+2026-06-19 21:19:22,845 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:22,845 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_029
+2026-06-19 21:19:22,847 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_029: ['none']
+2026-06-19 21:19:22,847 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,847 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,847 INFO damage_claim_verifier.main: Processing claim 20/44: user_030
+2026-06-19 21:19:22,848 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:22,848 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,848 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=torn_packaging, object_part=seal;box;contents
+2026-06-19 21:19:22,848 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_030/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,856 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,856 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue torn_packaging
+2026-06-19 21:19:22,859 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:22,860 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_030
+2026-06-19 21:19:22,861 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_030: ['none']
+2026-06-19 21:19:22,861 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,861 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,862 INFO damage_claim_verifier.main: Processing claim 21/44: user_031
+2026-06-19 21:19:22,862 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:22,862 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,863 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=water_damage, object_part=label;contents;box
+2026-06-19 21:19:22,863 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_031/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,866 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,867 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_031/img_2.jpg (ID: img_2)
+2026-06-19 21:19:22,869 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,869 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_031/img_3.jpg (ID: img_3)
+2026-06-19 21:19:22,879 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,880 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue water_damage
+2026-06-19 21:19:22,883 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:22,883 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_031
+2026-06-19 21:19:22,884 INFO damage_claim_verifier.risk_analyzer: User user_031 flagged with user_history_risk.
+2026-06-19 21:19:22,884 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_031: ['user_history_risk']
+2026-06-19 21:19:22,884 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,884 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,885 INFO damage_claim_verifier.main: Processing claim 22/44: user_032
+2026-06-19 21:19:22,885 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:22,885 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,886 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=missing_part, object_part=item;box
+2026-06-19 21:19:22,886 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_032/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,888 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,889 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_032/img_2.jpg (ID: img_2)
+2026-06-19 21:19:22,925 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,925 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue missing_part
+2026-06-19 21:19:22,927 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=package family=crack, broken, or missing part
+2026-06-19 21:19:22,927 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:22,928 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_032
+2026-06-19 21:19:22,928 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_032: ['none']
+2026-06-19 21:19:22,929 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,929 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,929 INFO damage_claim_verifier.main: Processing claim 23/44: user_034
+2026-06-19 21:19:22,929 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:22,929 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,930 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=dent, object_part=package_corner;label;contents;box
+2026-06-19 21:19:22,930 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_034/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,961 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,961 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_034/img_2.jpg (ID: img_2)
+2026-06-19 21:19:22,962 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,963 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue dent
+2026-06-19 21:19:22,964 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=package family=dent or scratch
+2026-06-19 21:19:22,965 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:22,965 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_034
+2026-06-19 21:19:22,966 INFO damage_claim_verifier.risk_analyzer: User user_034 flagged with user_history_risk.
+2026-06-19 21:19:22,966 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_034: ['user_history_risk']
+2026-06-19 21:19:22,966 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,967 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,967 INFO damage_claim_verifier.main: Processing claim 24/44: user_036
+2026-06-19 21:19:22,967 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:22,968 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,968 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=water_damage, object_part=box
+2026-06-19 21:19:22,968 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_036/img_1.jpg (ID: img_1)
+2026-06-19 21:19:22,980 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,981 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_036/img_2.jpg (ID: img_2)
+2026-06-19 21:19:22,989 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:22,989 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue water_damage
+2026-06-19 21:19:22,993 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:22,993 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_036
+2026-06-19 21:19:22,995 INFO damage_claim_verifier.risk_analyzer: User user_036 flagged with user_history_risk.
+2026-06-19 21:19:22,995 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_036: ['user_history_risk']
+2026-06-19 21:19:22,996 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:22,996 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:22,998 INFO damage_claim_verifier.main: Processing claim 25/44: user_037
+2026-06-19 21:19:22,999 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:22,999 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,000 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crushed_packaging, object_part=box
+2026-06-19 21:19:23,000 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_037/img_1.jpg (ID: img_1)
+2026-06-19 21:19:23,082 INFO damage_claim_verifier.image_analyzer: Image img_1 detected as blurry (score: 36.36)
+2026-06-19 21:19:23,083 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,084 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue crushed_packaging
+2026-06-19 21:19:23,085 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:23,086 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_037
+2026-06-19 21:19:23,087 INFO damage_claim_verifier.risk_analyzer: User user_037 flagged with user_history_risk.
+2026-06-19 21:19:23,088 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_037: ['blurry_image', 'user_history_risk']
+2026-06-19 21:19:23,088 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:23,088 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:23,089 INFO damage_claim_verifier.main: Processing claim 26/44: user_038
+2026-06-19 21:19:23,089 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:23,089 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,090 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=broken_part, object_part=item;box
+2026-06-19 21:19:23,090 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_038/img_1.jpg (ID: img_1)
+2026-06-19 21:19:23,101 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,102 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_038/img_2.jpg (ID: img_2)
+2026-06-19 21:19:23,669 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,670 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue broken_part
+2026-06-19 21:19:23,671 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=package family=crack, broken, or missing part
+2026-06-19 21:19:23,672 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:23,672 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_038
+2026-06-19 21:19:23,673 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_038: ['none']
+2026-06-19 21:19:23,673 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:23,673 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:23,673 INFO damage_claim_verifier.main: Processing claim 27/44: user_039
+2026-06-19 21:19:23,673 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:23,674 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,674 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=water_damage, object_part=contents;box
+2026-06-19 21:19:23,674 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_039/img_1.jpg (ID: img_1)
+2026-06-19 21:19:23,683 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,684 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue water_damage
+2026-06-19 21:19:23,687 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:23,687 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_039
+2026-06-19 21:19:23,689 INFO damage_claim_verifier.risk_analyzer: User user_039 flagged with user_history_risk.
+2026-06-19 21:19:23,689 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_039: ['user_history_risk']
+2026-06-19 21:19:23,689 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:23,690 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:23,690 INFO damage_claim_verifier.main: Processing claim 28/44: user_040
+2026-06-19 21:19:23,690 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:23,691 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,691 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=torn_packaging, object_part=contents;box
+2026-06-19 21:19:23,691 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_040/img_1.jpg (ID: img_1)
+2026-06-19 21:19:23,695 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,695 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_040/img_2.jpg (ID: img_2)
+2026-06-19 21:19:23,699 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,700 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_040/img_3.jpg (ID: img_3)
+2026-06-19 21:19:23,706 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,706 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue torn_packaging
+2026-06-19 21:19:23,708 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:23,709 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_040
+2026-06-19 21:19:23,710 INFO damage_claim_verifier.risk_analyzer: User user_040 flagged with user_history_risk.
+2026-06-19 21:19:23,710 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_040: ['user_history_risk']
+2026-06-19 21:19:23,710 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:23,711 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:23,711 INFO damage_claim_verifier.main: Processing claim 29/44: user_041
+2026-06-19 21:19:23,711 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:23,712 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,712 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=dent, object_part=front_bumper
+2026-06-19 21:19:23,712 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_041/img_1.jpg (ID: img_1)
+2026-06-19 21:19:23,975 INFO damage_claim_verifier.image_analyzer: Image img_1 detected as blurry (score: 97.22)
+2026-06-19 21:19:23,977 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,977 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_041/img_2.jpg (ID: img_2)
+2026-06-19 21:19:23,979 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,979 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_041/img_3.jpg (ID: img_3)
+2026-06-19 21:19:23,981 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,982 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue dent
+2026-06-19 21:19:23,985 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:23,985 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_041
+2026-06-19 21:19:23,987 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_041: ['blurry_image']
+2026-06-19 21:19:23,987 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:23,987 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:23,987 INFO damage_claim_verifier.main: Processing claim 30/44: user_042
+2026-06-19 21:19:23,988 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:23,988 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:23,989 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crack, object_part=rear_bumper
+2026-06-19 21:19:23,989 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_042/img_1.jpg (ID: img_1)
+2026-06-19 21:19:24,087 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,087 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_042/img_2.jpg (ID: img_2)
+2026-06-19 21:19:24,100 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,101 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue crack
+2026-06-19 21:19:24,103 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:24,104 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_042
+2026-06-19 21:19:24,105 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_042: ['none']
+2026-06-19 21:19:24,105 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:24,105 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:24,106 INFO damage_claim_verifier.main: Processing claim 31/44: user_043
+2026-06-19 21:19:24,106 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:24,106 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,107 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=dent, object_part=body
+2026-06-19 21:19:24,107 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_043/img_1.jpg (ID: img_1)
+2026-06-19 21:19:24,109 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,109 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue dent
+2026-06-19 21:19:24,111 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:24,111 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_043
+2026-06-19 21:19:24,112 INFO damage_claim_verifier.risk_analyzer: User user_043 flagged with user_history_risk.
+2026-06-19 21:19:24,112 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_043: ['user_history_risk']
+2026-06-19 21:19:24,112 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:24,112 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:24,112 INFO damage_claim_verifier.main: Processing claim 32/44: user_044
+2026-06-19 21:19:24,113 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:24,113 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,114 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=broken_part, object_part=screen
+2026-06-19 21:19:24,114 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_044/img_1.jpg (ID: img_1)
+2026-06-19 21:19:24,123 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,123 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_044/img_2.jpg (ID: img_2)
+2026-06-19 21:19:24,148 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,148 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue broken_part
+2026-06-19 21:19:24,149 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:24,149 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:24,150 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_044
+2026-06-19 21:19:24,150 INFO damage_claim_verifier.risk_analyzer: User user_044 flagged with user_history_risk.
+2026-06-19 21:19:24,151 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_044: ['user_history_risk']
+2026-06-19 21:19:24,151 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:24,151 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:24,151 INFO damage_claim_verifier.main: Processing claim 33/44: user_045
+2026-06-19 21:19:24,151 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:24,152 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,152 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crack, object_part=screen
+2026-06-19 21:19:24,152 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_045/img_1.jpg (ID: img_1)
+2026-06-19 21:19:24,168 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,168 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_045/img_2.jpg (ID: img_2)
+2026-06-19 21:19:24,171 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,171 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue crack
+2026-06-19 21:19:24,173 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:24,173 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:24,173 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_045
+2026-06-19 21:19:24,174 INFO damage_claim_verifier.risk_analyzer: User user_045 flagged with user_history_risk.
+2026-06-19 21:19:24,174 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_045: ['user_history_risk']
+2026-06-19 21:19:24,174 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:24,174 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:24,175 INFO damage_claim_verifier.main: Processing claim 34/44: user_047
+2026-06-19 21:19:24,175 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:24,176 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,176 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=dent, object_part=door
+2026-06-19 21:19:24,176 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_047/img_1.jpg (ID: img_1)
+2026-06-19 21:19:24,199 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,200 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_047/img_2.jpg (ID: img_2)
+2026-06-19 21:19:24,200 ERROR damage_claim_verifier.image_analyzer: OpenCV quality check failed for /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_047/img_2.jpg: Failed to load image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_047/img_2.jpg
+2026-06-19 21:19:24,201 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,201 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue dent
+2026-06-19 21:19:24,203 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:24,204 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_047
+2026-06-19 21:19:24,206 INFO damage_claim_verifier.risk_analyzer: User user_047 flagged with user_history_risk.
+2026-06-19 21:19:24,206 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_047: ['damage_not_visible', 'user_history_risk']
+2026-06-19 21:19:24,207 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:24,207 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:24,207 INFO damage_claim_verifier.main: Processing claim 35/44: user_046
+2026-06-19 21:19:24,208 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:24,208 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,208 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=broken_part, object_part=side_mirror;door
+2026-06-19 21:19:24,210 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_046/img_1.jpg (ID: img_1)
+2026-06-19 21:19:24,216 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,216 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_046/img_2.jpg (ID: img_2)
+2026-06-19 21:19:24,947 INFO damage_claim_verifier.image_analyzer: Image img_2 detected as blurry (score: 41.71)
+2026-06-19 21:19:24,949 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,949 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue broken_part
+2026-06-19 21:19:24,951 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:24,951 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_046
+2026-06-19 21:19:24,952 INFO damage_claim_verifier.risk_analyzer: User user_046 flagged with user_history_risk.
+2026-06-19 21:19:24,952 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_046: ['blurry_image', 'user_history_risk']
+2026-06-19 21:19:24,953 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:24,953 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:24,953 INFO damage_claim_verifier.main: Processing claim 36/44: user_034
+2026-06-19 21:19:24,954 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:24,954 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,954 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crushed_packaging, object_part=box
+2026-06-19 21:19:24,954 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_048/img_1.jpg (ID: img_1)
+2026-06-19 21:19:24,967 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,968 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_048/img_2.jpg (ID: img_2)
+2026-06-19 21:19:24,981 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,981 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue crushed_packaging
+2026-06-19 21:19:24,983 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:24,983 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_034
+2026-06-19 21:19:24,984 INFO damage_claim_verifier.risk_analyzer: User user_034 flagged with user_history_risk.
+2026-06-19 21:19:24,984 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_034: ['user_history_risk']
+2026-06-19 21:19:24,984 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:24,985 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:24,985 INFO damage_claim_verifier.main: Processing claim 37/44: user_042
+2026-06-19 21:19:24,985 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:24,985 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,985 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=unknown, object_part=rear_bumper
+2026-06-19 21:19:24,986 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_049/img_1.jpg (ID: img_1)
+2026-06-19 21:19:24,989 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:24,990 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_049/img_2.jpg (ID: img_2)
+2026-06-19 21:19:25,051 INFO damage_claim_verifier.image_analyzer: Image img_2 detected as blurry (score: 51.13)
+2026-06-19 21:19:25,055 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,055 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue unknown
+2026-06-19 21:19:25,055 WARNING damage_claim_verifier.evidence_checker: No issue family found for issue_type: unknown
+2026-06-19 21:19:25,055 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_042
+2026-06-19 21:19:25,057 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_042: ['blurry_image']
+2026-06-19 21:19:25,057 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:25,057 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:25,058 INFO damage_claim_verifier.main: Processing claim 38/44: user_022
+2026-06-19 21:19:25,058 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:25,058 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,058 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crack, object_part=screen
+2026-06-19 21:19:25,058 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_050/img_1.jpg (ID: img_1)
+2026-06-19 21:19:25,070 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,070 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_050/img_2.jpg (ID: img_2)
+2026-06-19 21:19:25,105 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,105 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue crack
+2026-06-19 21:19:25,109 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:25,110 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:25,110 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_022
+2026-06-19 21:19:25,112 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_022: ['none']
+2026-06-19 21:19:25,112 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:25,113 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:25,113 INFO damage_claim_verifier.main: Processing claim 39/44: user_016
+2026-06-19 21:19:25,113 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:25,114 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,114 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=dent, object_part=door
+2026-06-19 21:19:25,115 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_051/img_1.jpg (ID: img_1)
+2026-06-19 21:19:25,130 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,130 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_051/img_2.jpg (ID: img_2)
+2026-06-19 21:19:25,138 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,139 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_051/img_3.jpg (ID: img_3)
+2026-06-19 21:19:25,155 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,156 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue dent
+2026-06-19 21:19:25,158 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:25,158 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_016
+2026-06-19 21:19:25,159 INFO damage_claim_verifier.risk_analyzer: User user_016 flagged with user_history_risk.
+2026-06-19 21:19:25,159 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_016: ['user_history_risk']
+2026-06-19 21:19:25,159 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:25,160 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:25,160 INFO damage_claim_verifier.main: Processing claim 40/44: user_033
+2026-06-19 21:19:25,160 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:25,160 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,161 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=crushed_packaging, object_part=package_corner;item;box
+2026-06-19 21:19:25,161 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_052/img_1.jpg (ID: img_1)
+2026-06-19 21:19:25,162 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,163 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_052/img_2.jpg (ID: img_2)
+2026-06-19 21:19:25,168 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,168 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue crushed_packaging
+2026-06-19 21:19:25,171 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:25,171 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_033
+2026-06-19 21:19:25,172 INFO damage_claim_verifier.risk_analyzer: User user_033 flagged with user_history_risk.
+2026-06-19 21:19:25,172 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_033: ['user_history_risk']
+2026-06-19 21:19:25,173 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:25,173 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:25,173 INFO damage_claim_verifier.main: Processing claim 41/44: user_045
+2026-06-19 21:19:25,173 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:25,173 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,174 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=broken_part, object_part=keyboard
+2026-06-19 21:19:25,174 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_053/img_1.jpg (ID: img_1)
+2026-06-19 21:19:25,194 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:25,195 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_053/img_2.jpg (ID: img_2)
+2026-06-19 21:19:26,744 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:26,744 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue broken_part
+2026-06-19 21:19:26,745 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=crack, broken, or missing part
+2026-06-19 21:19:26,746 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:26,746 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_045
+2026-06-19 21:19:26,747 INFO damage_claim_verifier.risk_analyzer: User user_045 flagged with user_history_risk.
+2026-06-19 21:19:26,747 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_045: ['user_history_risk']
+2026-06-19 21:19:26,747 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:26,747 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:26,747 INFO damage_claim_verifier.main: Processing claim 42/44: user_041
+2026-06-19 21:19:26,747 INFO damage_claim_verifier.claim_parser: Parsing claim for object: car
+2026-06-19 21:19:26,748 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:26,748 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=scratch, object_part=front_bumper
+2026-06-19 21:19:26,748 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_054/img_1.jpg (ID: img_1)
+2026-06-19 21:19:26,757 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:26,757 INFO damage_claim_verifier.evidence_checker: Checking evidence for car with issue scratch
+2026-06-19 21:19:26,760 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.'
+2026-06-19 21:19:26,760 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_041
+2026-06-19 21:19:26,761 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_041: ['none']
+2026-06-19 21:19:26,761 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:26,762 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:26,762 INFO damage_claim_verifier.main: Processing claim 43/44: user_040
+2026-06-19 21:19:26,762 INFO damage_claim_verifier.claim_parser: Parsing claim for object: package
+2026-06-19 21:19:26,762 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:26,763 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=torn_packaging, object_part=seal;box
+2026-06-19 21:19:26,763 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_055/img_1.jpg (ID: img_1)
+2026-06-19 21:19:26,895 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:26,895 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_055/img_2.jpg (ID: img_2)
+2026-06-19 21:19:26,929 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:26,930 INFO damage_claim_verifier.evidence_checker: Checking evidence for package with issue torn_packaging
+2026-06-19 21:19:26,933 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:26,933 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_040
+2026-06-19 21:19:26,934 INFO damage_claim_verifier.risk_analyzer: User user_040 flagged with user_history_risk.
+2026-06-19 21:19:26,934 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_040: ['user_history_risk']
+2026-06-19 21:19:26,934 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:26,934 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:26,934 INFO damage_claim_verifier.main: Processing claim 44/44: user_045
+2026-06-19 21:19:26,935 INFO damage_claim_verifier.claim_parser: Parsing claim for object: laptop
+2026-06-19 21:19:26,935 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:26,935 INFO damage_claim_verifier.claim_parser: Parsed output: issue_type=dent, object_part=screen;keyboard;corner;body
+2026-06-19 21:19:26,936 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_056/img_1.jpg (ID: img_1)
+2026-06-19 21:19:26,939 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:26,939 INFO damage_claim_verifier.image_analyzer: Analyzing image: /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/dataset/images/test/case_056/img_2.jpg (ID: img_2)
+2026-06-19 21:19:26,944 INFO damage_claim_verifier: Using mock API response for model: claude-sonnet-4-6
+2026-06-19 21:19:26,944 INFO damage_claim_verifier.evidence_checker: Checking evidence for laptop with issue dent
+2026-06-19 21:19:26,947 WARNING damage_claim_verifier.evidence_checker: No matching evidence requirements for object=laptop family=dent or scratch
+2026-06-19 21:19:26,947 INFO damage_claim_verifier.evidence_checker: Evidence standard check result: met=False, reason='Failed to meet standard: Image img_1: claimed part not visible.; Image img_2: claimed part not vi...'
+2026-06-19 21:19:26,947 INFO damage_claim_verifier.risk_analyzer: Analyzing risk flags for user: user_045
+2026-06-19 21:19:26,949 INFO damage_claim_verifier.risk_analyzer: User user_045 flagged with user_history_risk.
+2026-06-19 21:19:26,949 INFO damage_claim_verifier.risk_analyzer: Identified risk flags for user_045: ['user_history_risk']
+2026-06-19 21:19:26,949 INFO damage_claim_verifier.decision_maker: Adjudicating final claim decision.
+2026-06-19 21:19:26,949 INFO damage_claim_verifier.decision_maker: Using rule-based decision (API unavailable)
+2026-06-19 21:19:26,955 INFO damage_claim_verifier.main: Pipeline finished. Wrote 44 rows to /home/siva/.gemini/antigravity/scratch/damage_claim_verifier/output.csv

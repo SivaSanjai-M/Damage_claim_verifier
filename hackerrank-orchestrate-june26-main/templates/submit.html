@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Submit Claim - Damage Claim Verifier</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Submit Claim</h1>
+      <form method="post" enctype="multipart/form-data">
+        <label>User Claim</label><br>
+        <textarea name="user_claim" rows="6" cols="80" placeholder="Paste the conversation transcript here"></textarea><br>
+        <label>Claim Object</label><br>
+        <input name="claim_object" value="package"><br><br>
+        <label>Images</label><br>
+        <input type="file" name="images" multiple><br><br>
+        <button type="submit">Submit Claim</button>
+      </form>
+      <p><a href="/">Back to output</a></p>
+    </div>
+  </body>
+</html>

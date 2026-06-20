@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Damage Claim Verifier</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="logo-section">
+          <h1>⚙️ Damage Claim Verifier</h1>
+          <p class="tagline">AI-powered claim validation system</p>
+        </div>
+        <nav>
+          <a href="/" class="nav-link active">Submit Claim</a>
+          <a href="/results" class="nav-link">📊 Results</a>
+        </nav>
+      </header>
+
+      <section class="card form-card">
+        <div class="form-header">
+          <h2>📝 Submit a Claim</h2>
+          <p>Fill in the claim details and upload supporting images</p>
+        </div>
+        
+        {% if request.args.get('status')=='success' %}
+        <div class="notice success">✓ Claim submitted successfully. <a href="/results">View results →</a></div>
+        {% endif %}
+        
+        <form id="claim-form" method="post" action="/submit" enctype="multipart/form-data" class="form">
+          <div class="form-group">
+            <label for="claim_object">📦 Claim Object</label>
+            <select name="claim_object" id="claim_object" required>
+              <option value="package">Package</option>
+              <option value="car">Car</option>
+              <option value="laptop">Laptop</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="user_claim">💬 Conversation Transcript</label>
+            <textarea name="user_claim" id="user_claim" rows="6" placeholder="Example: Customer: The package was damaged. Support: Can you provide images? Customer: Yes, I attached them." required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label class="upload-heading">📸 Upload Images (max 6)</label>
+            <div class="file-upload-area" id="uploadArea">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="17 8 12 3 7 8"></polyline>
+                <line x1="12" y1="3" x2="12" y2="15"></line>
+              </svg>
+              <input type="file" name="images" id="images" accept="image/*" multiple>
+              <p class="upload-label-main">Drop images here or click to select</p>
+              <p class="upload-label-sub">Supports JPG, PNG, WebP (Max 6 images)</p>
+            </div>
+            <div id="previews" class="previews"></div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn primary" type="submit">✓ Submit Claim</button>
+            <button class="btn secondary" type="reset" id="resetBtn">↻ Clear</button>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <script>
+      const imagesInput = document.getElementById('images');
+      const previews = document.getElementById('previews');
+      const fileUploadArea = document.querySelector('.file-upload-area');
+      
+      // Only open file chooser when clicking the upload box (not the heading label)
+      fileUploadArea?.addEventListener('click', ()=>{ imagesInput && imagesInput.click(); });
+
+      imagesInput?.addEventListener('change', updatePreviews);
+      
+      function updatePreviews() {
+        previews.innerHTML = '';
+        Array.from(imagesInput.files).slice(0,6).forEach(file=>{
+          const url = URL.createObjectURL(file);
+          const div = document.createElement('div');
+          div.className = 'thumb-wrapper';
+          const img = document.createElement('img');
+          img.src = url; img.className='thumb';
+          div.appendChild(img);
+          previews.appendChild(div);
+        });
+      }
+      
+      fileUploadArea?.addEventListener('dragover', (e)=>{ e.preventDefault(); fileUploadArea.classList.add('dragover'); });
+      fileUploadArea?.addEventListener('dragleave', ()=>{ fileUploadArea.classList.remove('dragover'); });
+      fileUploadArea?.addEventListener('drop', (e)=>{ e.preventDefault(); fileUploadArea.classList.remove('dragover'); imagesInput.files = e.dataTransfer.files; updatePreviews(); });
+      
+      document.getElementById('resetBtn')?.addEventListener('click', ()=>{ previews.innerHTML=''; });
+    </script>
+  </body>
+</html>

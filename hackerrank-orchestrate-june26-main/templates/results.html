@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Results Dashboard - Damage Claim Verifier</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="logo-section">
+          <h1>⚙️ Damage Claim Verifier</h1>
+          <p class="tagline">AI-powered claim validation system</p>
+        </div>
+        <nav>
+          <a href="/" class="nav-link">Submit Claim</a>
+          <a href="/results" class="nav-link active">📊 Results</a>
+        </nav>
+      </header>
+
+      <section class="card">
+        <div class="results-header">
+          <h2>📊 Results Dashboard</h2>
+        </div>
+
+        {% if records %}
+        <div class="stats-grid">
+          <div class="stat-card">
+            <p class="stat-value">{{ records|length }}</p>
+            <p class="stat-label">Total Claims</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-value">{{ records|selectattr('claim_status', 'equalto', 'supported')|list|length }}</p>
+            <p class="stat-label">Supported</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-value">{{ records|selectattr('claim_status', 'equalto', 'not_enough_information')|list|length }}</p>
+            <p class="stat-label">Insufficient Info</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-value">{{ records|selectattr('claim_status', 'equalto', 'contradicted')|list|length }}</p>
+            <p class="stat-label">Contradicted</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>User ID</th>
+                <th>Object</th>
+                <th>Part</th>
+                <th>Issue Type</th>
+                <th>Claim Status</th>
+                <th>Severity</th>
+                <th>Evidence Met</th>
+                <th>Evidence Reason</th>
+                <th>Supporting Images</th>
+                <th>Valid Image</th>
+                <th>Risk Flags</th>
+                <th>Justification</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in records %}
+              <tr>
+                <td><span class="user-badge">{{ row.get('user_id', 'N/A') }}</span></td>
+                <td><span class="object-badge">{{ row.get('claim_object', 'N/A') }}</span></td>
+                <td><span class="part-badge">{{ row.get('object_part', 'N/A') }}</span></td>
+                <td>
+                  {% if row.get('issue_type') != 'unknown' %}
+                    <span class="issue-badge">{{ row.get('issue_type', 'N/A') }}</span>
+                  {% else %}
+                    <span class="issue-badge unknown">unknown</span>
+                  {% endif %}
+                </td>
+                <td>
+                  <span class="status-badge {% if row.get('claim_status') == 'supported' %}success{% elif row.get('claim_status') == 'contradicted' %}error{% else %}warning{% endif %}">
+                    {{ row.get('claim_status', 'N/A') | replace('_', ' ') | title }}
+                  </span>
+                </td>
+                <td>
+                  {% set sev = row.get('severity', 'unknown') %}
+                  <span class="severity-badge {% if sev == 'high' %}high{% elif sev == 'medium' %}medium{% elif sev == 'low' %}low{% else %}none{% endif %}">
+                    {{ sev | title }}
+                  </span>
+                </td>
+                <td>
+                  {% if row.get('evidence_standard_met') == True or row.get('evidence_standard_met') == 'True' %}
+                    <span class="check-mark">✓</span>
+                  {% else %}
+                    <span class="cross-mark">✗</span>
+                  {% endif %}
+                </td>
+                <td>
+                  <div class="muted-small">{{ row.get('evidence_standard_met_reason', '') }}</div>
+                </td>
+                <td>
+                  <div class="supporting-images">
+                    {% if row.get('image_paths') %}
+                      {% for p in row.get('image_paths','').split(';') if p %}
+                        <a href="/images/{{ p }}" target="_blank"><img src="/images/{{ p }}" class="thumb-small" alt="img"></a>
+                      {% endfor %}
+                    {% else %}
+                      <span class="muted-small">none</span>
+                    {% endif %}
+                  </div>
+                </td>
+                <td>
+                  {% if row.get('valid_image') == True or row.get('valid_image') == 'True' %}
+                    <span class="check-mark">✓</span>
+                  {% else %}
+                    <span class="cross-mark">✗</span>
+                  {% endif %}
+                </td>
+                <td>
+                  {% if row.get('risk_flags') and row.get('risk_flags') != 'none' %}
+                    <span class="risk-badge">{{ row.get('risk_flags', 'none') }}</span>
+                  {% else %}
+                    <span class="risk-badge clean">none</span>
+                  {% endif %}
+                </td>
+                <td>
+                  <div class="muted-small" title="{{ row.get('claim_status_justification','') }}">{{ row.get('claim_status_justification','')[:120] }}{% if row.get('claim_status_justification') and row.get('claim_status_justification')|length > 120 %}...{% endif %}</div>
+                </td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% else %}
+        <div style="text-align: center; padding: 40px 20px; color: #6b7280;">
+          <p style="font-size: 16px; margin-bottom: 10px;">No results yet.</p>
+          <p style="font-size: 14px;"><a href="/" style="color: #2563eb; text-decoration: none; font-weight: 600;">Submit a claim →</a></p>
+        </div>
+        {% endif %}
+      </section>
+    </div>
+
+    <style>
+      .status-badge {
+        display: inline-block;
+        padding: 6px 12px;
+        border-radius: 6px;
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: capitalize;
+      }
+
+      .status-badge.success {
+        background: rgba(22, 163, 74, 0.1);
+        color: #16a34a;
+      }
+
+      .status-badge.error {
+        background: rgba(220, 38, 38, 0.1);
+        color: #dc2626;
+      }
+
+      .status-badge.warning {
+        background: rgba(249, 115, 22, 0.1);
+        color: #f97316;
+      }
+
+      .user-badge, .object-badge, .part-badge, .issue-badge, .severity-badge, .risk-badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 5px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .user-badge {
+        background: #e0e7ff;
+        color: #3730a3;
+      }
+
+      .object-badge {
+        background: #fce7f3;
+        color: #be123c;
+      }
+
+      .part-badge {
+        background: #fef3c7;
+        color: #d97706;
+      }
+
+      .issue-badge {
+        background: #f0fdf4;
+        color: #166534;
+      }
+
+      .issue-badge.unknown {
+        background: #f3f4f6;
+        color: #6b7280;
+      }
+
+      .severity-badge {
+        padding: 6px 12px;
+        border-radius: 6px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .severity-badge.high {
+        background: rgba(220, 38, 38, 0.1);
+        color: #dc2626;
+      }
+
+      .severity-badge.medium {
+        background: rgba(249, 115, 22, 0.1);
+        color: #f97316;
+      }
+
+      .severity-badge.low {
+        background: rgba(34, 197, 94, 0.1);
+        color: #22c55e;
+      }
+
+      .severity-badge.none {
+        background: rgba(107, 114, 128, 0.1);
+        color: #6b7280;
+      }
+
+      .risk-badge {
+        display: inline-block;
+        padding: 4px 10px;
+        border-radius: 5px;
+        font-size: 12px;
+        font-weight: 600;
+        background: rgba(239, 68, 68, 0.1);
+        color: #dc2626;
+      }
+
+      .risk-badge.clean {
+        background: rgba(34, 197, 94, 0.1);
+        color: #22c55e;
+      }
+
+      .check-mark {
+        color: #22c55e;
+        font-weight: bold;
+        margin-right: 4px;
+      }
+
+      .cross-mark {
+        color: #dc2626;
+        font-weight: bold;
+        margin-right: 4px;
+      }
+    </style>
+  </body>
+</html>
